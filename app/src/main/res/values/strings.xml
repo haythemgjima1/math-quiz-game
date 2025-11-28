@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">MathQuiz</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">MathQuiz</string>
+    <string name="welcome_subtitle">Practice math with AI-powered questions</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_sign_up">Sign Up</string>
+    <string name="btn_guest">Continue as Guest</string>
+    
+    <!-- Auth -->
+    <string name="auth_sign_in">Sign In</string>
+    <string name="auth_sign_up">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    
+    <!-- Onboarding -->
+    <string name="onboard_first_name">What\'s your first name?</string>
+    <string name="onboard_last_name">What\'s your last name?</string>
+    <string name="onboard_age">How old are you?</string>
+    
+    <!-- Home -->
+    <string name="home_greeting">Hello!</string>
+    <string name="home_select_level">Select Difficulty Level</string>
+    <string name="btn_start_practice">Start Practice</string>
+    
+    <!-- Quiz -->
+    <string name="quiz_progress">Question %1$d/%2$d</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_show_explanation">Show Explanation</string>
+    
+    <!-- Result -->
+    <string name="result_complete">Quiz Complete!</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_home">Back to Home</string>
+    
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No quiz attempts yet. Start practicing!</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_questions">Questions Per Session</string>
+    <string name="settings_offline">Offline Mode</string>
+    <string name="settings_sound">Sound</string>
+    <string name="btn_clear_data">Clear All Data</string>
+    <string name="btn_sign_out">Sign Out</string>
+    
+    <!-- Menu -->
+    <string name="menu_history">History</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+    
+    <!-- Level titles -->
+    <string name="level_child">Child</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+    
+    <!-- Level descriptions -->
+    <string name="level_child_desc">Simple arithmetic</string>
+    <string name="level_intermediate_desc">Division, fractions, percentages</string>
+    <string name="level_advanced_desc">Algebra, geometry, calculus</string>
+    
+    <!-- Content Descriptions -->
+    <string name="auth_image">Authentication illustration</string>
+    <string name="page_image">Page illustration</string>
+    <string name="toast_icon">Toast notification icon</string>
+</resources>
